@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boltzdock"
+version = "0.1.0"
+description = "Uni-Dock docking with Boltz-2 affinity-head rescoring"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "BoltzDock contributors" }
+]
+dependencies = [
+  "numpy==1.26.4",
+  "packaging>=20.0",
+  "pandas==2.3.3",
+  "scipy==1.13.1",
+  "scikit-learn==1.6.1",
+  "tqdm==4.68.3",
+  "pyyaml==6.0.2",
+  "biopython==1.84",
+  "rdkit==2026.3.1",
+  "gemmi==0.6.5",
+  "meeko==0.7.1",
+  "prody==2.6.1",
+  "torch==2.5.1",
+  "boltz==2.2.1",
+  "multiprocess==0.70.19",
+  "networkx==3.4.2",
+  "numba==0.61.0",
+]
+
+[project.optional-dependencies]
+gpu = []
+
+[project.scripts]
+boltzdock = "cli:main"
+
+[tool.setuptools]
+py-modules = ["cli", "config"]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["utils*", "scripts*", "vendor*"]
+
+[tool.setuptools.package-data]
+"vendor.boltz_affinity_backend" = ["LICENSE", "LICENSE.boltz"]
+"vendor.unidock_tools" = ["LICENSE"]

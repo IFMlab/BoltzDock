@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT="$(readlink -f "${BASH_SOURCE[0]}")"
+ROOT="$(cd "$(dirname "$SCRIPT")/.." && pwd)"
+
+if [[ -n "${BOLTZDOCK_PYTHON:-}" ]]; then
+  PYTHON="$BOLTZDOCK_PYTHON"
+elif [[ -n "${CONDA_PREFIX:-}" && -x "$CONDA_PREFIX/bin/python" ]]; then
+  PYTHON="$CONDA_PREFIX/bin/python"
+else
+  PYTHON="$(command -v python)"
+fi
+
+if [[ ! -x "$PYTHON" ]]; then
+  echo "ERROR: selected Python is not executable: $PYTHON" >&2
+  exit 2
+fi
+
+PYTHON_DIR="$(cd "$(dirname "$PYTHON")" && pwd)"
+export PYTHONPATH="$ROOT:${PYTHONPATH:-}"
+export PATH="$PYTHON_DIR:${PATH:-}"
+exec "$PYTHON" "$ROOT/cli.py" "$@"

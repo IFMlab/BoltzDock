@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Logs and scratch
+*.log
+nohup.out
+run.pid
+maxit.log
+tmp/
+scratch/
+benchmarks/
+boltzina.pdf
+
+# BoltzDock runtime outputs
+dataset.csv
+summary_metrics.txt
+resolved_config.json
+command.sh
+grid_config.json
+grid_config.txt
+vina_config.txt
+boltz_work/
+ligands/
+receptor/
+docking/
+boltzina2/
+analysis/
+results/
+logs/
+reports/
+out/
+workdir/
+
+# Large molecular/runtime artifacts
+*.pkl
+*.sdf
+*.pdbqt
+*.npz
+*.pt
+*.ckpt
+*.safetensors
+*.cif
+*.mmcif
+
+!example/**
+!vendor/**

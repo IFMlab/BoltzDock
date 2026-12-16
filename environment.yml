@@ -1,0 +1,17 @@
+name: boltzdock
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - setuptools
+  - wheel
+
+# Install BoltzDock and its Python dependencies after creating the environment:
+#   conda activate boltzdock
+#   pip install -e .
+#
+# Python package pins live in pyproject.toml so pip resolves one consistent
+# runtime set. External executables are installed or checked by:
+#   boltzdock setup --all --output-dir setup_check

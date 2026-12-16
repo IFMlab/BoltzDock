@@ -1,0 +1,8 @@
+target,candidate_reference_smiles,matching_label_ids,matching_label_values
+ADRA2B,Cc1ccnc(NCCOc2cccc(F)c2)c1,ZINC000301627464,1
+CNR1,Fc1ccc(C(F)(F)c2noc(-c3cnnn3-c3cccc(F)c3)n2)cc1,ZINC000521509217,1
+DRD4,CC(C)N1C[C@H](C)[C@H](NC(=O)N2Cc3ccc(C#N)cc3C2)C1,ZINC000594232893,1
+MTR1A,CCc1nc(SCc2cccc(C(=O)OC)c2)nc(O)c1C,ZINC000576887661,1
+SC6A4,O[C@H](CN1CCC[C@@H]1[C@H]1CCCO1)c1cc2ccccc2o1,ZINC000294308141,1
+SGMR2,Cc1c(C(=O)NCC[C@H](C)NCc2nccc(C)n2)ccn1C(C)C,ZINC001381212829,1
+AmpC,CC1=NC(CN2N=NC(C(=O)NCC=3OC=CC3C(=O)O)=C2C)=NO1,ZINCpb00000fR8Pm,1
